@@ -1,0 +1,18 @@
+# --- JAVA & MAVEN (Lo más importante) ---
+target/
+*.class
+*.jar
+*.war
+.mvn/
+mvnw
+mvnw.cmd
+
+# --- IDEs (Configuraciones de tu PC) ---
+.idea/
+*.iml
+.vscode/
+*.log
+
+# --- SISTEMA ---
+.DS_Store
+Thumbs.db
